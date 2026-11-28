@@ -1,37 +1,31 @@
 ---
 organisation: Nucleoo
 role: Software Engineer
-summary: Technology consultancy work across healthcare and supply-chain platforms.
+summary: Technology consultancy, healthcare and supply-chain clients.
 startPeriod: 2022-02
 endPeriod: 2024-06
 capabilities:
   - Full-stack product development
   - React and TypeScript
   - Node.js and APIs
-  - CI/CD
-  - Cloud infrastructure
+  - PostgreSQL and MongoDB
+  - Data pipelines
 ---
 
 #### Context
 
-Nucleoo is a technology consultancy. My work covered two client projects: Ksyos, a Dutch healthcare platform, and Retailisation, a supply-chain optimisation project.
-
-#### Responsibilities
-
-- Build and ship product workflows across frontend, backend, persistence, and delivery boundaries.
-- Implement authenticated user journeys, integrations, and API-driven systems.
-- Support delivery quality through automated testing, CI/CD, infrastructure workflows, observability, and team documentation.
+Nucleoo is a technology consultancy. I worked on two client projects with international teams: Ksyos, a Dutch healthcare platform, and Retailisation, a supply-chain optimisation project.
 
 #### Selected contributions
 
 ##### Ksyos
 
-- Built and shipped full-stack healthcare workflows using TypeScript, React, Node.js, and PostgreSQL.
-- Implemented secure SAML authentication for practitioner and patient workflows, and supported integrations with Medmij and Exact.
-- Built CI/CD and infrastructure workflows with GitHub Actions, AWS, and Terraform, supported by automated testing with Cypress, Mocha, and Chai, and observability with Datadog.
+- Built healthcare features end to end with React, TypeScript, Node.js, Express and PostgreSQL.
+- Built a treatment flow driven by branching business rules, from the decision logic to the screens.
+- Implemented SAML authentication for practitioners and patients, and integrations with MedMij and Exact.
+- Covered the work with Cypress, Mocha and Chai tests and shipped it through GitHub Actions.
 
 ##### Retailisation
 
-- Developed frontend and backend capabilities for supply-chain optimisation with Angular, TypeScript, Python, MongoDB, and PySpark, including ETL workflows on Azure Database and SQL.
-- Built data-oriented backend and frontend capabilities across SQL and NoSQL persistence.
-- Worked with delivery tooling including Jira and GitLab.
+- Built frontend and backend features for supply-chain optimisation with Angular, TypeScript, Python and MongoDB.
+- Worked on data processing with PySpark for supply chain optimisation.

@@ -13,7 +13,7 @@ test('case shows facts and sections', async ({ page }) => {
 
   const facts = page.locator('[data-case-facts]');
   await expect(facts.locator('dt', { hasText: 'role' })).toBeVisible();
-  await expect(facts).toContainText('Repository maintainer');
+  await expect(facts).toContainText('Design and build');
   await expect(facts.locator('dt', { hasText: 'stack' })).toBeVisible();
   await expect(facts).toContainText('Astro, TypeScript');
   await expect(facts.locator('dt', { hasText: 'source' })).toBeVisible();

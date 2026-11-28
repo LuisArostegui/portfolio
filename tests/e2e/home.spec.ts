@@ -441,7 +441,7 @@ test('home exposes SEO metadata and public-safe Person structured data', async (
   await expect(page).toHaveTitle('Luis Arostegui Ruiz | Software Engineer');
   await expect(page.locator('meta[name="description"]')).toHaveAttribute(
     'content',
-    'Frontend-focused software engineer building customer banking journeys in React and TypeScript at Openbank.',
+    'Software engineer at Openbank building customer-facing banking flows in React and TypeScript, and the shared frontend pieces teams reuse across web and mobile.',
   );
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
     'href',

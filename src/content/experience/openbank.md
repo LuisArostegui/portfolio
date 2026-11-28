@@ -1,30 +1,25 @@
 ---
 organisation: Openbank
 role: Software Engineer
-summary: Santander group digital bank focused on customer-facing banking experiences.
+summary: Santander group digital bank.
 startPeriod: 2024-06
 endPeriod: null
 capabilities:
   - Frontend engineering
   - React and TypeScript
-  - Dynamic form architecture
-  - Automated testing
+  - Backend-driven UI
+  - Accessibility
   - Technical coordination
 ---
 
-#### Context
-
-Openbank is a Santander group digital bank. My work focuses on customer-facing banking experiences built with React, TypeScript, and modern JavaScript.
-
 #### Responsibilities
 
-- Build and maintain banking journeys including customer profiles, KYC, consent management, accounts, and deposits.
-- Collaborate with Product, UX/UI, backend engineers, and QA from requirements and prototypes through implementation, testing, and release.
-- Coordinate technical decisions and delivery within the Customer vertical, identifying dependencies, reviewing implementations, and supporting engineers during critical releases.
+- Build customer-facing banking flows, including customer profiles, KYC, consent management, accounts and deposits, working with Product, UX/UI, backend engineers and QA from prototype to release.
 
 #### Selected contributions
 
-- Led the design and delivery of customer-facing banking experiences with React and TypeScript.
-- Designed a reusable dynamic form architecture used across web and hybrid applications, reducing duplicated implementation work and improving consistency between banking journeys.
-- Improved frontend quality and maintainability by leading ESLint and layout migrations, strengthening automated testing with Jest and React Testing Library, and promoting strongly typed, reusable components.
-- Debugged complex production issues across frontend code, backend integrations, and browser behaviour in a large banking platform.
+- Contributed to a reusable Know Your Customer (KYC) form engine, implementing dynamic question rendering and helping keep answers consistent when customers went back and edited an earlier step.
+- Mapped customer profile data from an API into typed frontend models.
+- Built a reusable image cropper, working within web and native app constraints.
+- Made custom controls accessible, with keyboard support, focus management and screen-reader announcements in listbox and dropdown components.
+- As interim Tech Lead for Customer, planned work with Product, UX/UI and API teams, reviewed changes, and prepared the migration plan other verticals reused for a major platform upgrade.

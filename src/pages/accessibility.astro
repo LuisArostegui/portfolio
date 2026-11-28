@@ -6,37 +6,34 @@ const contactEmail = 'luisarosteguiruizit@gmail.com';
 
 <BaseLayout
   title="Accessibility"
-  description="Accessibility statement for the Luis Arostegui Ruiz portfolio MVP."
+  description="Accessibility statement for the Luis Arostegui Ruiz portfolio."
   pathname="/accessibility/"
 >
   <section class="statement-hero" aria-labelledby="accessibility-heading">
-    <p class="eyebrow">Release readiness</p>
+    <p class="eyebrow">Statement</p>
     <h1 id="accessibility-heading">Accessibility</h1>
     <p>
-      This portfolio is built as a static, keyboard-accessible Astro site with
-      semantic HTML, visible focus styles, responsive layouts, and restrained
-      motion. Accessibility validation is part of the PT-44 MVP release gate.
+      This portfolio is a static site built with semantic HTML, visible focus
+      styles, responsive layouts and motion that respects reduced-motion
+      settings. Pages are built to work with a keyboard and without JavaScript.
     </p>
   </section>
 
   <section class="statement-section" aria-labelledby="intent-heading">
     <h2 id="intent-heading">Conformance intent</h2>
     <p>
-      The implemented MVP targets WCAG 2.2 Level AA for its public portfolio
-      scope. Automated checks support that work, but they do not establish full
-      conformance on their own.
+      The site targets WCAG 2.2 Level AA. Automated checks support that target,
+      but they do not establish full conformance on their own.
     </p>
   </section>
 
   <section class="statement-section" aria-labelledby="review-heading">
-    <h2 id="review-heading">Review scope in progress</h2>
+    <h2 id="review-heading">How it is checked</h2>
     <p>
-      The current planned review scope is the PT-44 Portfolio MVP validation
-      started on August 22, 2026. Until that validation matrix is complete, the
-      review remains in progress. It covers the Home, Projects, project detail,
-      Experience, Accessibility, and not-found routes, plus core navigation,
-      contact, CV, metadata, responsive behaviour, reduced motion, and
-      production-build output.
+      CI runs browser tests on pull requests targeting main and on pushes to
+      main. They cover navigation, responsive layouts and reduced motion, with
+      automated accessibility scans on Home, the case study and this statement.
+      A full manual accessibility review is still pending.
     </p>
   </section>
 
@@ -44,17 +41,12 @@ const contactEmail = 'luisarosteguiruizit@gmail.com';
     <h2 id="limitations-heading">Known limitations</h2>
     <ul>
       <li>
-        Validation is still being completed for the MVP release and combines
-        automated checks with manual keyboard, screen-reader, zoom, reflow,
-        motion, contrast, and content review.
+        Browsers, assistive technologies and personal settings can expose issues
+        that automated scans do not detect.
       </li>
       <li>
-        External tools, browsers, assistive technologies, and personal settings
-        can expose issues that are not detected by automated scans.
-      </li>
-      <li>
-        The site currently provides direct contact links instead of a contact
-        form, so there are no form validation states in the MVP scope.
+        Scroll-driven motion only runs in browsers that support scroll
+        timelines. Elsewhere, content is shown in its final state.
       </li>
     </ul>
   </section>
@@ -62,9 +54,9 @@ const contactEmail = 'luisarosteguiruizit@gmail.com';
   <section class="statement-section" aria-labelledby="feedback-heading">
     <h2 id="feedback-heading">Feedback</h2>
     <p>
-      If you find an accessibility barrier in this portfolio, send a note by
-      email and include the page, browser, device, assistive technology if
-      relevant, and what blocked the task.
+      If you find an accessibility barrier, send me an email with the page, your
+      browser and device, any assistive technology you use, and what blocked
+      you.
     </p>
     <a class="action" href={`mailto:${contactEmail}`}>Send an email</a>
   </section>
