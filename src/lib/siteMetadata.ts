@@ -45,7 +45,7 @@ export const siteMetadata = {
     name: 'Luis Arostegui Ruiz',
     jobTitle: 'Software Engineer',
     description:
-      'Software engineer with strong frontend expertise, focused on reliable, accessible, and maintainable web products.',
+      'Software engineer building customer-facing banking flows in React and TypeScript, and the shared frontend pieces teams reuse across web and mobile.',
     knowsAbout: [
       'Software engineering',
       'Frontend engineering',

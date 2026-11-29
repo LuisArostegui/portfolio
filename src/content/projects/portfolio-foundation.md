@@ -1,7 +1,7 @@
 ---
 title: Portfolio foundation
-summary: A public Astro portfolio built to present professional experience, project evidence, and engineering practice through typed content and static-first routes.
-role: Repository maintainer
+summary: I designed and built this site with Astro. Its pages are generated from Markdown checked at build time and served as static files, and browser tests cover navigation and accessibility.
+role: Design and build
 status: active
 featured: true
 order: 0
